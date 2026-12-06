@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="438" viewBox="0 0 880 438" role="img" aria-label="Deep-ML coverage: 13 of 2800 problems solved">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="438" viewBox="0 0 880 438" role="img" aria-label="Deep-ML coverage: 14 of 2800 problems solved">
 <style>
   .bg{fill:#ffffff}.tx{fill:#18181b}.dim{fill:#71717a}.none{fill:#e4e4e7}
   .e{fill:#15a349}.m{fill:#d08700}.h{fill:#dc2626}.u{fill:#a1a1aa}
@@ -538,13 +538,13 @@
 <rect x="776" y="101" width="7" height="7" rx="1.5" class="none"/>
 <rect x="785" y="101" width="7" height="7" rx="1.5" class="none"/>
 <rect x="794" y="101" width="7" height="7" rx="1.5" class="none"/>
-<text x="20" y="126" class="tx" font-size="11" font-family="ui-monospace,monospace">Calculus</text>
-<text x="860" y="126" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">2/13</text>
+<text x="20" y="126" class="tx" font-size="11" font-family="ui-monospace,monospace">Cuda</text>
+<text x="860" y="126" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">2/33</text>
 <rect x="20" y="134" width="7" height="7" rx="1.5" class="none"/>
 <rect x="29" y="134" width="7" height="7" rx="1.5" class="none"/>
 <rect x="38" y="134" width="7" height="7" rx="1.5" class="none"/>
-<rect x="47" y="134" width="7" height="7" rx="1.5" class="m"/>
-<rect x="56" y="134" width="7" height="7" rx="1.5" class="m"/>
+<rect x="47" y="134" width="7" height="7" rx="1.5" class="e"/>
+<rect x="56" y="134" width="7" height="7" rx="1.5" class="e"/>
 <rect x="65" y="134" width="7" height="7" rx="1.5" class="none"/>
 <rect x="74" y="134" width="7" height="7" rx="1.5" class="none"/>
 <rect x="83" y="134" width="7" height="7" rx="1.5" class="none"/>
@@ -553,13 +553,33 @@
 <rect x="110" y="134" width="7" height="7" rx="1.5" class="none"/>
 <rect x="119" y="134" width="7" height="7" rx="1.5" class="none"/>
 <rect x="128" y="134" width="7" height="7" rx="1.5" class="none"/>
-<text x="20" y="159" class="tx" font-size="11" font-family="ui-monospace,monospace">Optimization</text>
-<text x="860" y="159" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">1/43</text>
+<rect x="137" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="146" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="155" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="164" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="173" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="182" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="191" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="200" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="209" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="218" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="227" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="236" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="245" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="254" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="263" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="272" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="281" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="290" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="299" y="134" width="7" height="7" rx="1.5" class="none"/>
+<rect x="308" y="134" width="7" height="7" rx="1.5" class="none"/>
+<text x="20" y="159" class="tx" font-size="11" font-family="ui-monospace,monospace">Calculus</text>
+<text x="860" y="159" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">2/13</text>
 <rect x="20" y="167" width="7" height="7" rx="1.5" class="none"/>
 <rect x="29" y="167" width="7" height="7" rx="1.5" class="none"/>
 <rect x="38" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="47" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="56" y="167" width="7" height="7" rx="1.5" class="none"/>
+<rect x="47" y="167" width="7" height="7" rx="1.5" class="m"/>
+<rect x="56" y="167" width="7" height="7" rx="1.5" class="m"/>
 <rect x="65" y="167" width="7" height="7" rx="1.5" class="none"/>
 <rect x="74" y="167" width="7" height="7" rx="1.5" class="none"/>
 <rect x="83" y="167" width="7" height="7" rx="1.5" class="none"/>
@@ -567,43 +587,13 @@
 <rect x="101" y="167" width="7" height="7" rx="1.5" class="none"/>
 <rect x="110" y="167" width="7" height="7" rx="1.5" class="none"/>
 <rect x="119" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="128" y="167" width="7" height="7" rx="1.5" class="e"/>
-<rect x="137" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="146" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="155" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="164" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="173" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="182" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="191" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="200" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="209" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="218" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="227" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="236" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="245" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="254" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="263" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="272" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="281" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="290" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="299" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="308" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="317" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="326" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="335" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="344" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="353" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="362" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="371" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="380" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="389" y="167" width="7" height="7" rx="1.5" class="none"/>
-<rect x="398" y="167" width="7" height="7" rx="1.5" class="none"/>
-<text x="20" y="192" class="tx" font-size="11" font-family="ui-monospace,monospace">Cuda</text>
-<text x="860" y="192" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">1/33</text>
+<rect x="128" y="167" width="7" height="7" rx="1.5" class="none"/>
+<text x="20" y="192" class="tx" font-size="11" font-family="ui-monospace,monospace">Optimization</text>
+<text x="860" y="192" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">1/43</text>
 <rect x="20" y="200" width="7" height="7" rx="1.5" class="none"/>
 <rect x="29" y="200" width="7" height="7" rx="1.5" class="none"/>
 <rect x="38" y="200" width="7" height="7" rx="1.5" class="none"/>
-<rect x="47" y="200" width="7" height="7" rx="1.5" class="e"/>
+<rect x="47" y="200" width="7" height="7" rx="1.5" class="none"/>
 <rect x="56" y="200" width="7" height="7" rx="1.5" class="none"/>
 <rect x="65" y="200" width="7" height="7" rx="1.5" class="none"/>
 <rect x="74" y="200" width="7" height="7" rx="1.5" class="none"/>
@@ -612,7 +602,7 @@
 <rect x="101" y="200" width="7" height="7" rx="1.5" class="none"/>
 <rect x="110" y="200" width="7" height="7" rx="1.5" class="none"/>
 <rect x="119" y="200" width="7" height="7" rx="1.5" class="none"/>
-<rect x="128" y="200" width="7" height="7" rx="1.5" class="none"/>
+<rect x="128" y="200" width="7" height="7" rx="1.5" class="e"/>
 <rect x="137" y="200" width="7" height="7" rx="1.5" class="none"/>
 <rect x="146" y="200" width="7" height="7" rx="1.5" class="none"/>
 <rect x="155" y="200" width="7" height="7" rx="1.5" class="none"/>
@@ -633,6 +623,16 @@
 <rect x="290" y="200" width="7" height="7" rx="1.5" class="none"/>
 <rect x="299" y="200" width="7" height="7" rx="1.5" class="none"/>
 <rect x="308" y="200" width="7" height="7" rx="1.5" class="none"/>
+<rect x="317" y="200" width="7" height="7" rx="1.5" class="none"/>
+<rect x="326" y="200" width="7" height="7" rx="1.5" class="none"/>
+<rect x="335" y="200" width="7" height="7" rx="1.5" class="none"/>
+<rect x="344" y="200" width="7" height="7" rx="1.5" class="none"/>
+<rect x="353" y="200" width="7" height="7" rx="1.5" class="none"/>
+<rect x="362" y="200" width="7" height="7" rx="1.5" class="none"/>
+<rect x="371" y="200" width="7" height="7" rx="1.5" class="none"/>
+<rect x="380" y="200" width="7" height="7" rx="1.5" class="none"/>
+<rect x="389" y="200" width="7" height="7" rx="1.5" class="none"/>
+<rect x="398" y="200" width="7" height="7" rx="1.5" class="none"/>
 <text x="20" y="225" class="tx" font-size="11" font-family="ui-monospace,monospace">Deep Learning</text>
 <text x="860" y="225" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">0/697</text>
 <rect x="20" y="233" width="7" height="7" rx="1.5" class="none"/>
@@ -1792,5 +1792,5 @@
 <rect x="587" y="398" width="7" height="7" rx="1.5" class="none"/>
 <rect x="596" y="398" width="7" height="7" rx="1.5" class="none"/>
 <rect x="605" y="398" width="7" height="7" rx="1.5" class="none"/>
-<text x="20" y="429" class="dim" font-size="10.5" font-family="ui-monospace,monospace">13 of 2800 problems solved on Deep-ML  ·  top 8 categories shown</text>
+<text x="20" y="429" class="dim" font-size="10.5" font-family="ui-monospace,monospace">14 of 2800 problems solved on Deep-ML  ·  top 8 categories shown</text>
 </svg>

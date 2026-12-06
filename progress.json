@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:08:45.482Z",
+  "generated_at": "2026-12-06T11:35:56.971Z",
   "items": {
     "problem:195": {
       "kind": "problem",
@@ -224,6 +224,19 @@
       "path": "math/0330-sizing-a-cuda-launch-ceiling-division-idle-threads-and-grid-stride-loops",
       "first_solved_at": "2026-12-06T11:08:44.582Z",
       "last_pushed_at": "2026-12-06T11:08:44.582Z"
+    },
+    "problem:1202": {
+      "kind": "problem",
+      "id": "1202",
+      "title": "Vector Addition",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1202",
+      "path": "problems/1202-vector-addition",
+      "first_solved_at": "2026-12-06T11:35:55.733Z",
+      "last_pushed_at": "2026-12-06T11:35:55.733Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }
