@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:08:23.020Z",
+  "generated_at": "2026-12-07T10:14:09.916Z",
   "items": {
     "problem:195": {
       "kind": "problem",
@@ -289,6 +289,19 @@
       "last_pushed_at": "2026-12-07T09:08:21.993Z",
       "language": "python",
       "lines": 97
+    },
+    "problem:1205": {
+      "kind": "problem",
+      "id": "1205",
+      "title": "Grid-Stride Loop: Square Each Element",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1205",
+      "path": "problems/1205-grid-stride-loop-square-each-element",
+      "first_solved_at": "2026-12-07T10:13:59.022Z",
+      "last_pushed_at": "2026-12-07T10:13:59.022Z",
+      "language": "python",
+      "lines": 73
     }
   }
 }
