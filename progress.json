@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:34:24.318Z",
+  "generated_at": "2026-12-07T06:34:38.633Z",
   "items": {
     "problem:195": {
       "kind": "problem",
@@ -250,6 +250,19 @@
       "last_pushed_at": "2026-12-07T06:34:23.450Z",
       "language": "python",
       "lines": 38
+    },
+    "problem:1203": {
+      "kind": "problem",
+      "id": "1203",
+      "title": "Scalar Multiply (a * x)",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1203",
+      "path": "problems/1203-scalar-multiply-a-x",
+      "first_solved_at": "2026-12-07T06:34:37.982Z",
+      "last_pushed_at": "2026-12-07T06:34:37.982Z",
+      "language": "python",
+      "lines": 52
     }
   }
 }
