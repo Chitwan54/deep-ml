@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:35:56.971Z",
+  "generated_at": "2026-12-07T06:34:24.318Z",
   "items": {
     "problem:195": {
       "kind": "problem",
@@ -237,6 +237,19 @@
       "last_pushed_at": "2026-12-06T11:35:55.733Z",
       "language": "python",
       "lines": 46
+    },
+    "problem:1674": {
+      "kind": "problem",
+      "id": "1674",
+      "title": "Catch a Bad Launch: CUDA Error Checking",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1674",
+      "path": "problems/1674-catch-a-bad-launch-cuda-error-checking",
+      "first_solved_at": "2026-12-07T06:34:23.450Z",
+      "last_pushed_at": "2026-12-07T06:34:23.450Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
