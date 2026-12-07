@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:34:38.633Z",
+  "generated_at": "2026-12-07T06:34:49.403Z",
   "items": {
     "problem:195": {
       "kind": "problem",
@@ -263,6 +263,19 @@
       "last_pushed_at": "2026-12-07T06:34:37.982Z",
       "language": "python",
       "lines": 52
+    },
+    "problem:1204": {
+      "kind": "problem",
+      "id": "1204",
+      "title": "ReLU Activation",
+      "difficulty": "easy",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1204",
+      "path": "problems/1204-relu-activation",
+      "first_solved_at": "2026-12-07T06:34:48.459Z",
+      "last_pushed_at": "2026-12-07T06:34:48.459Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }
