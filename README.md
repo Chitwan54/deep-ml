@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**24** solved · 19 problems · 0 labs · 5 math · 0 intuition
+**25** solved · 19 problems · 0 labs · 6 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -40,6 +40,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Why Minibatches: Gradient Variance vs Batch Size](https://www.deep-ml.com/math-problems/130) | easy | 2026-10-20 | [solution](math/0130-why-minibatches-gradient-variance-vs-batch-size) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-10-19 | [solution](math/0002-multivariate-calculus) |
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-11-12 | [solution](math/0014-orthogonality-and-projections) |
+| [The Bandwidth Floor: How Fast Can an Element-wise Kernel Be?](https://www.deep-ml.com/math-problems/332) | medium | 2026-12-08 | [solution](math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-11-07 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
 
 ---
