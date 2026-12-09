@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**26** solved · 19 problems · 0 labs · 7 math · 0 intuition
+**27** solved · 20 problems · 0 labs · 7 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -23,6 +23,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Sigmoid and GELU with __device__ Functions](https://www.deep-ml.com/problems/1675) | easy | 2026-12-07 | [solution](problems/1675-sigmoid-and-gelu-with-device-functions) |
 | [Vector Addition](https://www.deep-ml.com/problems/1202) | easy | 2026-12-06 | [solution](problems/1202-vector-addition) |
 | [Your First CUDA Kernel: Thread Index](https://www.deep-ml.com/problems/1201) | easy | 2026-12-05 | [solution](problems/1201-your-first-cuda-kernel-thread-index) |
+| [Add Two Matrices (2D Grid)](https://www.deep-ml.com/problems/1206) | medium | 2026-12-09 | [solution](problems/1206-add-two-matrices-2d-grid) |
 | [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-10-20 | [solution](problems/0214-chain-rule-for-composite-functions) |
 | [Gaussian Elimination for Solving Linear Systems](https://www.deep-ml.com/problems/58) | medium | 2026-10-10 | [solution](problems/0058-gaussian-elimination-for-solving-linear-systems) |
 | [Implement Gradient Descent Variants with MSE Loss](https://www.deep-ml.com/problems/47) | medium | 2026-10-21 | [solution](problems/0047-implement-gradient-descent-variants-with-mse-loss) |

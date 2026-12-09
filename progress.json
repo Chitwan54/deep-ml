@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:15:32.573Z",
+  "generated_at": "2026-12-09T03:24:33.527Z",
   "items": {
     "problem:195": {
       "kind": "problem",
@@ -324,6 +324,19 @@
       "path": "math/0331-from-thread-index-to-memory-address-row-major-offsets-channels-and-coalescing",
       "first_solved_at": "2026-12-09T02:15:31.830Z",
       "last_pushed_at": "2026-12-09T02:15:31.830Z"
+    },
+    "problem:1206": {
+      "kind": "problem",
+      "id": "1206",
+      "title": "Add Two Matrices (2D Grid)",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1206",
+      "path": "problems/1206-add-two-matrices-2d-grid",
+      "first_solved_at": "2026-12-09T03:24:30.250Z",
+      "last_pushed_at": "2026-12-09T03:24:30.250Z",
+      "language": "python",
+      "lines": 113
     }
   }
 }
