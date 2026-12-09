@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:40:47.247Z",
+  "generated_at": "2026-12-09T02:15:32.573Z",
   "items": {
     "problem:195": {
       "kind": "problem",
@@ -313,6 +313,17 @@
       "path": "math/0332-the-bandwidth-floor-how-fast-can-an-element-wise-kernel-be",
       "first_solved_at": "2026-12-08T16:40:46.470Z",
       "last_pushed_at": "2026-12-08T16:40:46.470Z"
+    },
+    "math:331": {
+      "kind": "math",
+      "id": "331",
+      "title": "From Thread Index to Memory Address: Row-Major Offsets, Channels and Coalescing",
+      "difficulty": "easy",
+      "category": "GPU Programming",
+      "url": "https://www.deep-ml.com/math-problems/331",
+      "path": "math/0331-from-thread-index-to-memory-address-row-major-offsets-channels-and-coalescing",
+      "first_solved_at": "2026-12-09T02:15:31.830Z",
+      "last_pushed_at": "2026-12-09T02:15:31.830Z"
     }
   }
 }
