@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**34** solved · 20 problems · 1 labs · 7 math · 6 intuition
+**35** solved · 20 problems · 1 labs · 7 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -60,6 +60,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-22 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-22 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-09 | [solution](intuition/the-billionaire-the-billionaire) |
+| [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-23 | [solution](intuition/the-shadow-the-shadow) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-23 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 
 ---
