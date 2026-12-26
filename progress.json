@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:15:55.566Z",
+  "generated_at": "2026-12-26T08:39:39.438Z",
   "items": {
     "problem:195": {
       "kind": "problem",
@@ -489,6 +489,19 @@
       "path": "math/0104-training-error-test-error-and-the-bayes-rate",
       "first_solved_at": "2026-12-25T17:15:53.717Z",
       "last_pushed_at": "2026-12-25T17:15:53.717Z"
+    },
+    "intuition:stacking-straight-lines": {
+      "kind": "intuition",
+      "id": "stacking-straight-lines",
+      "title": "Stacking straight lines",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/stacking-straight-lines",
+      "path": "intuition/stacking-straight-lines-stacking-straight-lines",
+      "first_solved_at": "2026-12-26T08:39:38.750Z",
+      "last_pushed_at": "2026-12-26T08:39:38.750Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
