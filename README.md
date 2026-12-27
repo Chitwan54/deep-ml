@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**44** solved · 21 problems · 1 labs · 11 math · 11 intuition
+**45** solved · 22 problems · 1 labs · 11 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [ReLU Activation](https://www.deep-ml.com/problems/1204) | easy | 2026-12-07 | [solution](problems/1204-relu-activation) |
 | [Scalar Multiply (a * x)](https://www.deep-ml.com/problems/1203) | easy | 2026-12-07 | [solution](problems/1203-scalar-multiply-a-x) |
 | [Sigmoid and GELU with __device__ Functions](https://www.deep-ml.com/problems/1675) | easy | 2026-12-07 | [solution](problems/1675-sigmoid-and-gelu-with-device-functions) |
+| [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-27 | [solution](problems/0024-single-neuron) |
 | [Vector Addition](https://www.deep-ml.com/problems/1202) | easy | 2026-12-06 | [solution](problems/1202-vector-addition) |
 | [Your First CUDA Kernel: Thread Index](https://www.deep-ml.com/problems/1201) | easy | 2026-12-05 | [solution](problems/1201-your-first-cuda-kernel-thread-index) |
 | [Add Two Matrices (2D Grid)](https://www.deep-ml.com/problems/1206) | medium | 2026-12-09 | [solution](problems/1206-add-two-matrices-2d-grid) |
