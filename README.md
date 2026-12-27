@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**41** solved · 21 problems · 1 labs · 9 math · 10 intuition
+**42** solved · 21 problems · 1 labs · 9 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -59,6 +59,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-22 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
+| [Every input meets every error](https://www.deep-ml.com/intuition/every-input-meets-every-error) | easy | 2026-12-27 | [solution](intuition/every-input-meets-every-error-every-input-meets-every-error) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-22 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-22 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-22 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
