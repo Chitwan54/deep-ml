@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**46** solved · 23 problems · 1 labs · 11 math · 11 intuition
+**47** solved · 24 problems · 1 labs · 11 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Catch a Bad Launch: CUDA Error Checking](https://www.deep-ml.com/problems/1674) | easy | 2026-12-07 | [solution](problems/1674-catch-a-bad-launch-cuda-error-checking) |
+| [Derivatives of Activation Functions](https://www.deep-ml.com/problems/217) | easy | 2026-12-29 | [solution](problems/0217-derivatives-of-activation-functions) |
 | [Grid-Stride Loop: Square Each Element](https://www.deep-ml.com/problems/1205) | easy | 2026-12-07 | [solution](problems/1205-grid-stride-loop-square-each-element) |
 | [Implement Orthogonal Projection of a Vector onto a Line](https://www.deep-ml.com/problems/66) | easy | 2026-10-18 | [solution](problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line) |
 | [Implement ReLU Activation Function](https://www.deep-ml.com/problems/42) | easy | 2026-12-28 | [solution](problems/0042-implement-relu-activation-function) |
