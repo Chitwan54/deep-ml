@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:48:01.763Z",
+  "generated_at": "2026-12-29T18:21:52.240Z",
   "items": {
     "problem:195": {
       "kind": "problem",
@@ -589,6 +589,19 @@
       "last_pushed_at": "2026-12-29T17:48:00.771Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:25": {
+      "kind": "problem",
+      "id": "25",
+      "title": "Single Neuron with Backpropagation",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/25",
+      "path": "problems/0025-single-neuron-with-backpropagation",
+      "first_solved_at": "2026-12-29T18:21:43.398Z",
+      "last_pushed_at": "2026-12-29T18:21:43.398Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
