@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:50:10.842Z",
+  "generated_at": "2026-12-31T15:45:24.709Z",
   "items": {
     "problem:195": {
       "kind": "problem",
@@ -628,6 +628,19 @@
       "last_pushed_at": "2026-12-31T12:50:10.028Z",
       "language": "python",
       "lines": 42
+    },
+    "lab:6": {
+      "kind": "lab",
+      "id": "6",
+      "title": "MNIST: Build Neural Network from Scratch (NumPy Only)",
+      "difficulty": "hard",
+      "category": "Neural Network Fundamentals",
+      "url": "https://www.deep-ml.com/labs/6",
+      "path": "labs/0006-mnist-build-neural-network-from-scratch-numpy-only",
+      "first_solved_at": "2026-12-31T15:45:23.953Z",
+      "last_pushed_at": "2026-12-31T15:45:23.953Z",
+      "language": "python",
+      "lines": 120
     }
   }
 }
