@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:10:09.183Z",
+  "generated_at": "2026-12-31T19:14:58.107Z",
   "items": {
     "problem:195": {
       "kind": "problem",
@@ -665,6 +665,19 @@
       "path": "math/0131-variance-preservation-and-he-glorot-scaling",
       "first_solved_at": "2026-12-31T19:10:08.263Z",
       "last_pushed_at": "2026-12-31T19:10:08.263Z"
+    },
+    "problem:289": {
+      "kind": "problem",
+      "id": "289",
+      "title": "Implement Xavier/Glorot Weight Initialization",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/289",
+      "path": "problems/0289-implement-xavier-glorot-weight-initialization",
+      "first_solved_at": "2026-12-31T19:14:56.977Z",
+      "last_pushed_at": "2026-12-31T19:14:56.977Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
