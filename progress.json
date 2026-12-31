@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:24:44.306Z",
+  "generated_at": "2026-12-31T12:50:10.842Z",
   "items": {
     "problem:195": {
       "kind": "problem",
@@ -615,6 +615,19 @@
       "last_pushed_at": "2026-12-31T10:24:43.351Z",
       "language": "python",
       "lines": 66
+    },
+    "problem:1076": {
+      "kind": "problem",
+      "id": "1076",
+      "title": "Backpropagation Gradients for a Dense Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1076",
+      "path": "problems/1076-backpropagation-gradients-for-a-dense-layer",
+      "first_solved_at": "2026-12-31T12:50:10.028Z",
+      "last_pushed_at": "2026-12-31T12:50:10.028Z",
+      "language": "python",
+      "lines": 42
     }
   }
 }
